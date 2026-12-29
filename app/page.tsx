@@ -68,8 +68,10 @@ export default function Home() {
               </div>
 
               <h1 className="mt-5 text-5xl leading-[1.1] font-extrabold uppercase tracking-tight sm:text-[4rem]">
-                <span className="block text-slate-50">{PROFILE.firstName}</span>
-                <span className="block bg-gradient-to-r from-emerald-400 via-teal-300 to-amber-400 bg-clip-text text-transparent">
+                <span className="block bg-gradient-to-r from-emerald-400 via-teal-300 to-cyan-400 bg-clip-text text-transparent">
+                  {PROFILE.firstName}
+                </span>
+                <span className="block bg-gradient-to-r from-cyan-400 via-teal-300 to-emerald-400 bg-clip-text text-transparent">
                   {PROFILE.lastName}
                 </span>
               </h1>
