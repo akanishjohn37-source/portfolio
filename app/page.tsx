@@ -49,7 +49,7 @@ function renderSkillIcon(icon: SkillCard["icon"], className: string) {
 
 export default function Home() {
   return (
-    <div className="flex min-h-screen flex-col bg-[#0a0a0a] text-white">
+    <div className="flex min-h-screen flex-col bg-[#090d16] text-slate-50">
       <Navbar />
 
       <main className="flex-1">
@@ -60,20 +60,20 @@ export default function Home() {
         >
           <div className="mx-auto grid w-full max-w-[1200px] items-center gap-12 px-6 py-16 sm:px-8 lg:grid-cols-2">
             <div className="relative z-10 max-w-[600px]">
-              <p className="text-sm font-semibold uppercase tracking-[2px] text-[#00d2ff] sm:text-base">
+              <p className="text-sm font-semibold uppercase tracking-[2px] text-emerald-400 sm:text-base">
                 HELLO, I&apos;M
               </p>
 
               <h1 className="mt-3 text-5xl leading-[1.1] font-extrabold uppercase tracking-tight sm:text-[4.25rem]">
-                <span className="block text-white">{PROFILE.firstName}</span>
+                <span className="block text-slate-50">{PROFILE.firstName}</span>
                 <span className="gradient-text block">{PROFILE.lastName}</span>
               </h1>
 
-              <h2 className="mt-4 text-lg font-medium text-[#a0a0a0] sm:text-2xl">
+              <h2 className="mt-4 text-lg font-medium text-slate-400 sm:text-2xl">
                 {PROFILE.headline}
               </h2>
 
-              <p className="mt-5 text-base leading-relaxed text-[#a0a0a0]">
+              <p className="mt-5 text-base leading-relaxed text-slate-400">
                 {PROFILE.shortBio}
               </p>
 
@@ -84,7 +84,7 @@ export default function Home() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="GitHub profile"
-                  className="inline-flex h-[45px] w-[45px] items-center justify-center rounded-full border border-white/10 bg-white/5 text-white transition-all duration-300 hover:-translate-y-1 hover:border-[#00d2ff] hover:bg-[#00d2ff] hover:text-[#0a0a0a]"
+                  className="inline-flex h-[45px] w-[45px] items-center justify-center rounded-full border border-slate-800 bg-slate-900/70 text-slate-200 transition-all duration-300 hover:-translate-y-1 hover:border-emerald-400 hover:bg-emerald-400 hover:text-slate-950"
                 >
                   <GitHubIcon className="h-5 w-5" />
                 </a>
@@ -93,21 +93,21 @@ export default function Home() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="LinkedIn profile"
-                  className="inline-flex h-[45px] w-[45px] items-center justify-center rounded-full border border-white/10 bg-white/5 text-white transition-all duration-300 hover:-translate-y-1 hover:border-[#00d2ff] hover:bg-[#00d2ff] hover:text-[#0a0a0a]"
+                  className="inline-flex h-[45px] w-[45px] items-center justify-center rounded-full border border-slate-800 bg-slate-900/70 text-slate-200 transition-all duration-300 hover:-translate-y-1 hover:border-emerald-400 hover:bg-emerald-400 hover:text-slate-950"
                 >
                   <LinkedInIcon className="h-5 w-5" />
                 </a>
                 <a
                   href={`mailto:${PROFILE.email}`}
                   aria-label="Send email"
-                  className="inline-flex h-[45px] w-[45px] items-center justify-center rounded-full border border-white/10 bg-white/5 text-white transition-all duration-300 hover:-translate-y-1 hover:border-[#00d2ff] hover:bg-[#00d2ff] hover:text-[#0a0a0a]"
+                  className="inline-flex h-[45px] w-[45px] items-center justify-center rounded-full border border-slate-800 bg-slate-900/70 text-slate-200 transition-all duration-300 hover:-translate-y-1 hover:border-emerald-400 hover:bg-emerald-400 hover:text-slate-950"
                 >
                   <MailIcon className="h-5 w-5" />
                 </a>
                 <a
                   href={`tel:${PROFILE.phone.replace(/\s+/g, "")}`}
                   aria-label="Call phone"
-                  className="inline-flex h-[45px] w-[45px] items-center justify-center rounded-full border border-white/10 bg-white/5 text-white transition-all duration-300 hover:-translate-y-1 hover:border-[#00d2ff] hover:bg-[#00d2ff] hover:text-[#0a0a0a]"
+                  className="inline-flex h-[45px] w-[45px] items-center justify-center rounded-full border border-slate-800 bg-slate-900/70 text-slate-200 transition-all duration-300 hover:-translate-y-1 hover:border-emerald-400 hover:bg-emerald-400 hover:text-slate-950"
                 >
                   <PhoneIcon className="h-5 w-5" />
                 </a>
@@ -117,13 +117,13 @@ export default function Home() {
               <div className="mt-8 flex flex-wrap items-center gap-4">
                 <a
                   href="#projects"
-                  className="gradient-bg inline-flex items-center justify-center rounded-full px-7 py-3 text-sm font-semibold text-white shadow-[0_4px_15px_rgba(0,210,255,0.3)] transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_8px_25px_rgba(0,210,255,0.45)]"
+                  className="gradient-bg inline-flex items-center justify-center rounded-full px-7 py-3 text-sm font-semibold text-slate-950 shadow-[0_4px_15px_rgba(16,185,129,0.3)] transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_8px_25px_rgba(16,185,129,0.45)]"
                 >
                   View My Work
                 </a>
                 <a
                   href="#contact"
-                  className="inline-flex items-center justify-center rounded-full border-2 border-[#00d2ff] px-7 py-2.5 text-sm font-semibold text-[#00d2ff] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#00d2ff]/10"
+                  className="inline-flex items-center justify-center rounded-full border-2 border-emerald-400 px-7 py-2.5 text-sm font-semibold text-emerald-400 transition-all duration-300 hover:-translate-y-0.5 hover:bg-emerald-400/10"
                 >
                   Contact Me
                 </a>
@@ -135,8 +135,8 @@ export default function Home() {
               className="pointer-events-none relative hidden h-[420px] items-center justify-center lg:flex"
               aria-hidden="true"
             >
-              <div className="animate-orb-pulse absolute h-[380px] w-[380px] rounded-full bg-gradient-to-br from-[#00d2ff]/40 to-[#3a7bd5]/35 blur-[80px]" />
-              <div className="animate-orb-float absolute right-10 bottom-10 h-[280px] w-[280px] rounded-full bg-[#7f00ff]/35 blur-[65px]" />
+              <div className="animate-orb-pulse absolute h-[380px] w-[380px] rounded-full bg-gradient-to-br from-emerald-500/30 to-teal-600/25 blur-[85px]" />
+              <div className="animate-orb-float absolute right-10 bottom-10 h-[280px] w-[280px] rounded-full bg-amber-500/25 blur-[70px]" />
             </div>
           </div>
         </section>
@@ -148,23 +148,23 @@ export default function Home() {
               About Me
             </h2>
 
-            <p className="text-sm font-semibold uppercase tracking-[2px] text-[#00d2ff]">
+            <p className="text-sm font-semibold uppercase tracking-[2px] text-emerald-400">
               Who I Am
             </p>
 
-            <div className="mt-5 space-y-5 text-base leading-[1.8] text-[#a0a0a0] sm:text-lg">
+            <div className="mt-5 space-y-5 text-base leading-[1.8] text-slate-400 sm:text-lg">
               {PROFILE.aboutParagraphs.map((paragraph) => (
                 <p key={paragraph}>{paragraph}</p>
               ))}
             </div>
 
-            <div className="mt-12 grid grid-cols-1 gap-8 border-t border-white/10 pt-10 sm:grid-cols-3">
+            <div className="mt-12 grid grid-cols-1 gap-8 border-t border-slate-800 pt-10 sm:grid-cols-3">
               {PROFILE.stats.map((stat) => (
                 <div key={stat.label}>
-                  <p className="text-4xl font-bold text-[#7f00ff]">
+                  <p className="text-4xl font-bold text-amber-400">
                     {stat.value}
                   </p>
-                  <p className="mt-2 text-xs font-medium uppercase tracking-wider text-[#a0a0a0]">
+                  <p className="mt-2 text-xs font-medium uppercase tracking-wider text-slate-400">
                     {stat.label}
                   </p>
                 </div>
@@ -184,13 +184,13 @@ export default function Home() {
               {SKILL_CARDS.map((skill) => (
                 <div
                   key={skill.name}
-                  className="group flex flex-col items-center justify-center rounded-[15px] border border-white/5 bg-[#111111] px-4 py-7 text-center transition-all duration-300 hover:-translate-y-2.5 hover:border-[#00d2ff] hover:bg-white/[0.03] hover:shadow-[0_10px_30px_rgba(0,210,255,0.15)]"
+                  className="group flex flex-col items-center justify-center rounded-[15px] border border-slate-800/80 bg-[#111827] px-4 py-7 text-center transition-all duration-300 hover:-translate-y-2.5 hover:border-emerald-400 hover:bg-slate-800/60 hover:shadow-[0_10px_30px_rgba(16,185,129,0.15)]"
                 >
                   {renderSkillIcon(
                     skill.icon,
-                    "h-10 w-10 text-[#a0a0a0] transition-all duration-300 group-hover:scale-110 group-hover:text-[#00d2ff]"
+                    "h-10 w-10 text-slate-400 transition-all duration-300 group-hover:scale-110 group-hover:text-emerald-400"
                   )}
-                  <span className="mt-4 text-sm font-medium text-white">
+                  <span className="mt-4 text-sm font-medium text-slate-100">
                     {skill.name}
                   </span>
                 </div>
@@ -210,18 +210,18 @@ export default function Home() {
               {SERVICES.map((service) => (
                 <div
                   key={service.title}
-                  className="group relative overflow-hidden rounded-[20px] border border-white/10 bg-[#111111] px-7 py-10 text-center transition-all duration-300 hover:-translate-y-2.5 hover:border-[#00d2ff]"
+                  className="group relative overflow-hidden rounded-[20px] border border-slate-800 bg-[#111827] px-7 py-10 text-center transition-all duration-300 hover:-translate-y-2.5 hover:border-emerald-400"
                 >
-                  <div className="pointer-events-none absolute inset-0 bg-gradient-to-br from-[#00d2ff]/5 to-[#7f00ff]/5 opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
+                  <div className="pointer-events-none absolute inset-0 bg-gradient-to-br from-emerald-500/5 to-amber-500/5 opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
                   <div className="relative z-10 flex flex-col items-center">
                     {renderSkillIcon(
                       service.icon,
-                      "h-12 w-12 text-[#3a7bd5] transition-all duration-300 group-hover:scale-110 group-hover:text-[#00d2ff]"
+                      "h-12 w-12 text-emerald-500 transition-all duration-300 group-hover:scale-110 group-hover:text-amber-400"
                     )}
-                    <h3 className="mt-5 text-xl font-semibold text-white">
+                    <h3 className="mt-5 text-xl font-semibold text-slate-50">
                       {service.title}
                     </h3>
-                    <p className="mt-3 text-sm leading-relaxed text-[#a0a0a0]">
+                    <p className="mt-3 text-sm leading-relaxed text-slate-400">
                       {service.description}
                     </p>
                   </div>
@@ -238,32 +238,32 @@ export default function Home() {
               Experience &amp; Education
             </h2>
 
-            <div className="relative space-y-6 before:absolute before:top-0 before:bottom-0 before:left-5 before:w-0.5 before:bg-white/10 md:before:left-1/2 md:before:-translate-x-1/2">
+            <div className="relative space-y-6 before:absolute before:top-0 before:bottom-0 before:left-5 before:w-0.5 before:bg-slate-800 md:before:left-1/2 md:before:-translate-x-1/2">
               {EXPERIENCE.map((item) => (
                 <article
                   key={`${item.company}-${item.period}`}
-                  className="relative z-10 ml-10 rounded-[15px] border border-white/10 bg-[#111111] p-6 transition-all duration-300 hover:-translate-y-1 hover:border-[#00d2ff] md:ml-0"
+                  className="relative z-10 ml-10 rounded-[15px] border border-slate-800 bg-[#111827] p-6 transition-all duration-300 hover:-translate-y-1 hover:border-emerald-400 md:ml-0"
                 >
                   <div className="flex flex-wrap items-center justify-between gap-2">
-                    <span className="text-xs font-semibold uppercase tracking-wider text-[#00d2ff]">
+                    <span className="text-xs font-semibold uppercase tracking-wider text-emerald-400">
                       {item.period}
                     </span>
                     {item.current && (
-                      <span className="rounded-full bg-[#00d2ff]/10 px-2.5 py-0.5 text-xs font-medium text-[#00d2ff]">
+                      <span className="rounded-full bg-emerald-500/15 px-2.5 py-0.5 text-xs font-medium text-emerald-300">
                         Current
                       </span>
                     )}
                   </div>
-                  <h3 className="mt-2 text-lg font-semibold text-white">
+                  <h3 className="mt-2 text-lg font-semibold text-slate-50">
                     {item.role}
                   </h3>
-                  <p className="mt-0.5 text-sm italic text-[#a0a0a0]">
+                  <p className="mt-0.5 text-sm italic text-slate-400">
                     {item.company} &middot; {item.location}
                   </p>
-                  <ul className="mt-3 space-y-1.5 text-sm leading-relaxed text-[#a0a0a0]">
+                  <ul className="mt-3 space-y-1.5 text-sm leading-relaxed text-slate-400">
                     {item.bullets.map((bullet) => (
                       <li key={bullet} className="flex gap-2">
-                        <span className="mt-2 h-1 w-1 shrink-0 rounded-full bg-[#00d2ff]" />
+                        <span className="mt-2 h-1 w-1 shrink-0 rounded-full bg-emerald-400" />
                         <span>{bullet}</span>
                       </li>
                     ))}
@@ -274,15 +274,15 @@ export default function Home() {
               {EDUCATION.map((edu) => (
                 <article
                   key={edu.degree}
-                  className="relative z-10 ml-10 rounded-[15px] border border-white/10 bg-[#111111] p-6 transition-all duration-300 hover:-translate-y-1 hover:border-[#7f00ff] md:ml-0"
+                  className="relative z-10 ml-10 rounded-[15px] border border-slate-800 bg-[#111827] p-6 transition-all duration-300 hover:-translate-y-1 hover:border-amber-400 md:ml-0"
                 >
-                  <span className="text-xs font-semibold uppercase tracking-wider text-[#7f00ff]">
+                  <span className="text-xs font-semibold uppercase tracking-wider text-amber-400">
                     {edu.period} &middot; Education
                   </span>
-                  <h3 className="mt-2 text-lg font-semibold text-white">
+                  <h3 className="mt-2 text-lg font-semibold text-slate-50">
                     {edu.degree}
                   </h3>
-                  <p className="mt-0.5 text-sm italic text-[#a0a0a0]">
+                  <p className="mt-0.5 text-sm italic text-slate-400">
                     {edu.institution} &middot; {edu.location} ({edu.university})
                   </p>
                 </article>
@@ -291,22 +291,22 @@ export default function Home() {
 
             {/* Certifications */}
             <div className="mt-12">
-              <h3 className="mb-5 text-center text-sm font-semibold uppercase tracking-[2px] text-[#00d2ff]">
+              <h3 className="mb-5 text-center text-sm font-semibold uppercase tracking-[2px] text-emerald-400">
                 Certifications
               </h3>
               <div className="grid gap-4 sm:grid-cols-3">
                 {CERTIFICATIONS.map((cert) => (
                   <div
                     key={cert.title}
-                    className="rounded-[15px] border border-white/10 bg-[#111111] p-4 transition-all duration-300 hover:-translate-y-1 hover:border-[#00d2ff]"
+                    className="rounded-[15px] border border-slate-800 bg-[#111827] p-4 transition-all duration-300 hover:-translate-y-1 hover:border-emerald-400"
                   >
-                    <p className="text-xs font-semibold uppercase tracking-wider text-[#7f00ff]">
+                    <p className="text-xs font-semibold uppercase tracking-wider text-amber-400">
                       {cert.date}
                     </p>
-                    <p className="mt-1.5 text-sm font-medium text-white">
+                    <p className="mt-1.5 text-sm font-medium text-slate-100">
                       {cert.title}
                     </p>
-                    <p className="mt-1 text-xs text-[#a0a0a0]">{cert.issuer}</p>
+                    <p className="mt-1 text-xs text-slate-400">{cert.issuer}</p>
                   </div>
                 ))}
               </div>
@@ -325,15 +325,15 @@ export default function Home() {
               {PROJECTS.map((project) => (
                 <article
                   key={project.title}
-                  className="group flex h-full flex-col justify-between rounded-[20px] border border-white/10 bg-[#111111] p-7 transition-all duration-300 hover:-translate-y-2.5 hover:border-[#00d2ff] hover:shadow-[0_14px_35px_rgba(0,0,0,0.6)]"
+                  className="group flex h-full flex-col justify-between rounded-[20px] border border-slate-800 bg-[#111827] p-7 transition-all duration-300 hover:-translate-y-2.5 hover:border-emerald-400 hover:shadow-[0_14px_35px_rgba(0,0,0,0.6)]"
                 >
                   <div>
                     <div className="flex items-start justify-between gap-4">
                       <div>
-                        <h3 className="text-xl font-semibold text-white">
+                        <h3 className="text-xl font-semibold text-slate-50">
                           {project.title}
                         </h3>
-                        <p className="mt-1 text-xs font-medium text-[#00d2ff]">
+                        <p className="mt-1 text-xs font-medium text-emerald-400">
                           {project.subtitle}
                         </p>
                       </div>
@@ -342,32 +342,32 @@ export default function Home() {
                         target="_blank"
                         rel="noopener noreferrer"
                         aria-label={`View ${project.title} on GitHub`}
-                        className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-white/10 bg-white/5 text-[#a0a0a0] transition-colors group-hover:border-[#00d2ff] group-hover:text-[#00d2ff]"
+                        className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-slate-800 bg-slate-900/70 text-slate-400 transition-colors group-hover:border-emerald-400 group-hover:text-emerald-400"
                       >
                         <ArrowUpRightIcon className="h-4 w-4" />
                       </a>
                     </div>
 
-                    <p className="mt-4 text-sm leading-relaxed text-[#a0a0a0]">
+                    <p className="mt-4 text-sm leading-relaxed text-slate-400">
                       {project.description}
                     </p>
 
-                    <ul className="mt-4 space-y-1.5 text-sm text-[#a0a0a0]">
+                    <ul className="mt-4 space-y-1.5 text-sm text-slate-400">
                       {project.highlights.map((item) => (
                         <li key={item} className="flex gap-2">
-                          <span className="mt-2 h-1 w-1 shrink-0 rounded-full bg-[#7f00ff]" />
+                          <span className="mt-2 h-1 w-1 shrink-0 rounded-full bg-amber-400" />
                           <span>{item}</span>
                         </li>
                       ))}
                     </ul>
                   </div>
 
-                  <div className="mt-6 flex flex-wrap items-center justify-between gap-4 border-t border-white/10 pt-4">
+                  <div className="mt-6 flex flex-wrap items-center justify-between gap-4 border-t border-slate-800 pt-4">
                     <div className="flex flex-wrap gap-2">
                       {project.tech.map((tag) => (
                         <span
                           key={tag}
-                          className="rounded-full bg-[#00d2ff]/10 px-3 py-1 text-xs font-medium text-[#00d2ff]"
+                          className="rounded-full border border-emerald-500/20 bg-emerald-500/10 px-3 py-1 text-xs font-medium text-emerald-300"
                         >
                           {tag}
                         </span>
@@ -378,7 +378,7 @@ export default function Home() {
                       href={project.githubUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 text-xs font-semibold text-white transition-colors hover:text-[#00d2ff]"
+                      className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-200 transition-colors hover:text-emerald-400"
                     >
                       <GitHubIcon className="h-4 w-4" />
                       <span>Code</span>
@@ -393,7 +393,7 @@ export default function Home() {
                 href={PROFILE.github}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center rounded-full border-2 border-[#00d2ff] px-8 py-3 text-sm font-semibold text-[#00d2ff] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#00d2ff]/10"
+                className="inline-flex items-center justify-center rounded-full border-2 border-emerald-400 px-8 py-3 text-sm font-semibold text-emerald-400 transition-all duration-300 hover:-translate-y-0.5 hover:bg-emerald-400/10"
               >
                 View All Projects on GitHub
               </a>
@@ -405,8 +405,8 @@ export default function Home() {
         <ContactSection />
       </main>
 
-      {/* Pure Black Footer */}
-      <footer className="border-t border-white/10 bg-black py-10">
+      {/* Deep Slate Footer */}
+      <footer className="border-t border-slate-800/80 bg-[#060910] py-10">
         <div className="mx-auto flex max-w-[1200px] flex-col items-center gap-4 px-6 text-center sm:px-8">
           <div className="flex items-center gap-5">
             <a
@@ -414,7 +414,7 @@ export default function Home() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="GitHub"
-              className="text-[#a0a0a0] transition-all duration-300 hover:-translate-y-1 hover:text-[#00d2ff]"
+              className="text-slate-400 transition-all duration-300 hover:-translate-y-1 hover:text-emerald-400"
             >
               <GitHubIcon className="h-5 w-5" />
             </a>
@@ -423,23 +423,23 @@ export default function Home() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="LinkedIn"
-              className="text-[#a0a0a0] transition-all duration-300 hover:-translate-y-1 hover:text-[#00d2ff]"
+              className="text-slate-400 transition-all duration-300 hover:-translate-y-1 hover:text-emerald-400"
             >
               <LinkedInIcon className="h-5 w-5" />
             </a>
             <a
               href={`mailto:${PROFILE.email}`}
               aria-label="Email"
-              className="text-[#a0a0a0] transition-all duration-300 hover:-translate-y-1 hover:text-[#00d2ff]"
+              className="text-slate-400 transition-all duration-300 hover:-translate-y-1 hover:text-emerald-400"
             >
               <MailIcon className="h-5 w-5" />
             </a>
           </div>
 
-          <p className="text-xs text-[#a0a0a0]">
+          <p className="text-xs text-slate-400">
             &copy; 2026 {PROFILE.name}. All rights reserved.
           </p>
-          <p className="text-xs text-[#a0a0a0]">
+          <p className="text-xs text-slate-400">
             Made with{" "}
             <span className="animate-heart text-[#ff4757]" aria-label="love">
               &#9829;

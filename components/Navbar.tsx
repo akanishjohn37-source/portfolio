@@ -31,7 +31,7 @@ export function Navbar() {
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         scrolled
-          ? "h-[70px] border-b border-white/10 bg-[#0a0a0a]/80 shadow-[0_10px_30px_rgba(0,0,0,0.45)] backdrop-blur-md"
+          ? "h-[70px] border-b border-slate-800/80 bg-[#090d16]/85 shadow-[0_10px_30px_rgba(0,0,0,0.45)] backdrop-blur-md"
           : "h-20 bg-transparent"
       }`}
     >
@@ -48,7 +48,7 @@ export function Navbar() {
             <a
               key={link.href}
               href={link.href}
-              className="text-sm font-medium text-white/90 transition-colors duration-300 hover:text-[#00d2ff]"
+              className="text-sm font-medium text-slate-200 transition-colors duration-300 hover:text-emerald-400"
             >
               {link.label}
             </a>
@@ -58,7 +58,7 @@ export function Navbar() {
         <button
           type="button"
           onClick={() => setOpen((prev) => !prev)}
-          className="inline-flex items-center justify-center rounded-lg border border-white/10 bg-white/5 p-2 text-white transition-colors hover:border-[#00d2ff] hover:text-[#00d2ff] lg:hidden"
+          className="inline-flex items-center justify-center rounded-lg border border-slate-800 bg-slate-900/70 p-2 text-slate-100 transition-colors hover:border-emerald-400 hover:text-emerald-400 lg:hidden"
           aria-expanded={open}
           aria-label="Toggle navigation menu"
         >
@@ -72,7 +72,7 @@ export function Navbar() {
 
       {/* Mobile full-width slide-in drawer */}
       <div
-        className={`fixed inset-x-0 top-[70px] bottom-0 z-40 bg-[#0a0a0a]/95 backdrop-blur-lg transition-all duration-300 lg:hidden ${
+        className={`fixed inset-x-0 top-[70px] bottom-0 z-40 bg-[#090d16]/95 backdrop-blur-lg transition-all duration-300 lg:hidden ${
           open
             ? "pointer-events-auto translate-x-0 opacity-100"
             : "pointer-events-none -translate-x-full opacity-0"
@@ -87,7 +87,7 @@ export function Navbar() {
               key={link.href}
               href={link.href}
               onClick={() => setOpen(false)}
-              className="text-xl font-semibold text-white transition-colors hover:text-[#00d2ff]"
+              className="text-xl font-semibold text-slate-100 transition-colors hover:text-emerald-400"
             >
               {link.label}
             </a>

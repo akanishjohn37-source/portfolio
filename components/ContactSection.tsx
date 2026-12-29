@@ -91,7 +91,7 @@ export function ContactSection() {
               <h3 className="text-2xl font-semibold text-white">
                 Let&apos;s Talk
               </h3>
-              <p className="mt-3 max-w-md text-base leading-relaxed text-[#a0a0a0]">
+              <p className="mt-3 max-w-md text-base leading-relaxed text-slate-400">
                 I&apos;m currently open to entry-level Software Developer and
                 Python / Django backend engineering opportunities. Feel free to
                 reach out directly or send a message.
@@ -99,12 +99,12 @@ export function ContactSection() {
             </div>
 
             <div className="space-y-4 pt-2 text-sm sm:text-base">
-              <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-white/10 bg-[#111111] px-4 py-3.5">
-                <div className="flex items-center gap-3.5 text-white">
-                  <MailIcon className="h-5 w-5 shrink-0 text-[#00d2ff]" />
+              <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-slate-800 bg-[#111827] px-4 py-3.5">
+                <div className="flex items-center gap-3.5 text-slate-100">
+                  <MailIcon className="h-5 w-5 shrink-0 text-emerald-400" />
                   <a
                     href={`mailto:${PROFILE.email}`}
-                    className="break-all font-medium transition-colors hover:text-[#00d2ff]"
+                    className="break-all font-medium transition-colors hover:text-emerald-400"
                   >
                     {PROFILE.email}
                   </a>
@@ -112,13 +112,13 @@ export function ContactSection() {
                 <button
                   type="button"
                   onClick={handleCopyEmail}
-                  className="inline-flex shrink-0 items-center gap-1.5 rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs font-medium text-[#a0a0a0] transition-all hover:border-[#00d2ff] hover:text-[#00d2ff]"
+                  className="inline-flex shrink-0 items-center gap-1.5 rounded-full border border-slate-700 bg-slate-800/70 px-3 py-1 text-xs font-medium text-slate-300 transition-all hover:border-emerald-400 hover:text-emerald-400"
                   aria-label="Copy email address"
                 >
                   {copied ? (
                     <>
-                      <CheckIcon className="h-3.5 w-3.5 text-[#00d2ff]" />
-                      <span className="text-[#00d2ff]">Copied</span>
+                      <CheckIcon className="h-3.5 w-3.5 text-emerald-400" />
+                      <span className="text-emerald-400">Copied</span>
                     </>
                   ) : (
                     <>
@@ -129,18 +129,18 @@ export function ContactSection() {
                 </button>
               </div>
 
-              <div className="flex items-center gap-3.5 rounded-xl border border-white/10 bg-[#111111] px-4 py-3.5 text-white">
-                <PhoneIcon className="h-5 w-5 shrink-0 text-[#00d2ff]" />
+              <div className="flex items-center gap-3.5 rounded-xl border border-slate-800 bg-[#111827] px-4 py-3.5 text-slate-100">
+                <PhoneIcon className="h-5 w-5 shrink-0 text-emerald-400" />
                 <a
                   href={`tel:${PROFILE.phone.replace(/\s+/g, "")}`}
-                  className="font-medium transition-colors hover:text-[#00d2ff]"
+                  className="font-medium transition-colors hover:text-emerald-400"
                 >
                   {PROFILE.phone}
                 </a>
               </div>
 
-              <div className="flex items-center gap-3.5 rounded-xl border border-white/10 bg-[#111111] px-4 py-3.5 text-[#a0a0a0]">
-                <MapPinIcon className="h-5 w-5 shrink-0 text-[#00d2ff]" />
+              <div className="flex items-center gap-3.5 rounded-xl border border-slate-800 bg-[#111827] px-4 py-3.5 text-slate-400">
+                <MapPinIcon className="h-5 w-5 shrink-0 text-emerald-400" />
                 <span>{PROFILE.location}</span>
               </div>
             </div>
@@ -148,13 +148,13 @@ export function ContactSection() {
 
           <form
             onSubmit={handleSubmit}
-            className="rounded-[20px] border border-white/10 bg-[#111111] p-6 sm:p-10"
+            className="rounded-[20px] border border-slate-800 bg-[#111827] p-6 sm:p-10"
           >
             <div className="space-y-5">
               <div>
                 <label
                   htmlFor="contact-name"
-                  className="block text-xs font-medium uppercase tracking-wider text-[#a0a0a0]"
+                  className="block text-xs font-medium uppercase tracking-wider text-slate-400"
                 >
                   Your Name
                 </label>
@@ -167,14 +167,14 @@ export function ContactSection() {
                   value={name}
                   onChange={(e) => setName(e.target.value)}
                   placeholder="Enter your name"
-                  className="mt-2 w-full rounded-lg border border-white/10 bg-white/5 px-4 py-3 text-sm text-white placeholder:text-[#a0a0a0]/60 transition-colors focus:border-[#00d2ff] focus:bg-white/10 focus:outline-none"
+                  className="mt-2 w-full rounded-lg border border-slate-800 bg-slate-950/60 px-4 py-3 text-sm text-white placeholder:text-slate-500 transition-colors focus:border-emerald-400 focus:bg-slate-950 focus:outline-none"
                 />
               </div>
 
               <div>
                 <label
                   htmlFor="contact-email"
-                  className="block text-xs font-medium uppercase tracking-wider text-[#a0a0a0]"
+                  className="block text-xs font-medium uppercase tracking-wider text-slate-400"
                 >
                   Your Email
                 </label>
@@ -186,14 +186,14 @@ export function ContactSection() {
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   placeholder="you@example.com"
-                  className="mt-2 w-full rounded-lg border border-white/10 bg-white/5 px-4 py-3 text-sm text-white placeholder:text-[#a0a0a0]/60 transition-colors focus:border-[#00d2ff] focus:bg-white/10 focus:outline-none"
+                  className="mt-2 w-full rounded-lg border border-slate-800 bg-slate-950/60 px-4 py-3 text-sm text-white placeholder:text-slate-500 transition-colors focus:border-emerald-400 focus:bg-slate-950 focus:outline-none"
                 />
               </div>
 
               <div>
                 <label
                   htmlFor="contact-message"
-                  className="block text-xs font-medium uppercase tracking-wider text-[#a0a0a0]"
+                  className="block text-xs font-medium uppercase tracking-wider text-slate-400"
                 >
                   Your Message
                 </label>
@@ -206,7 +206,7 @@ export function ContactSection() {
                   value={message}
                   onChange={(e) => setMessage(e.target.value)}
                   placeholder="Tell me about the role, project, or opportunity..."
-                  className="mt-2 w-full resize-y rounded-lg border border-white/10 bg-white/5 px-4 py-3 text-sm text-white placeholder:text-[#a0a0a0]/60 transition-colors focus:border-[#00d2ff] focus:bg-white/10 focus:outline-none"
+                  className="mt-2 w-full resize-y rounded-lg border border-slate-800 bg-slate-950/60 px-4 py-3 text-sm text-white placeholder:text-slate-500 transition-colors focus:border-emerald-400 focus:bg-slate-950 focus:outline-none"
                 />
               </div>
             </div>
@@ -218,7 +218,7 @@ export function ContactSection() {
             )}
             {status.state === "success" && (
               <p
-                className="mt-4 text-xs font-medium text-[#00d2ff]"
+                className="mt-4 text-xs font-medium text-emerald-400"
                 role="status"
               >
                 {status.message}
@@ -227,7 +227,7 @@ export function ContactSection() {
 
             <button
               type="submit"
-              className="gradient-bg mt-6 inline-flex w-full items-center justify-center rounded-full px-7 py-3.5 text-sm font-semibold text-white shadow-[0_4px_15px_rgba(0,210,255,0.3)] transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_8px_25px_rgba(0,210,255,0.45)]"
+              className="gradient-bg mt-6 inline-flex w-full items-center justify-center rounded-full px-7 py-3.5 text-sm font-semibold text-slate-950 shadow-[0_4px_15px_rgba(16,185,129,0.3)] transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_8px_25px_rgba(16,185,129,0.45)]"
             >
               Send Message
             </button>
