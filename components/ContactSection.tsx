@@ -35,44 +35,50 @@ export function ContactSection() {
     }
   }
 
-  async function handleSubmit(event: FormEvent<HTMLFormElement>) {
+  function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
-    setStatus({ state: "submitting" });
+    const trimmedName = name.trim();
+    const trimmedEmail = email.trim();
+    const trimmedMessage = message.trim();
 
-    try {
-      const response = await fetch("/api/contact", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ name, email, message }),
-      });
-      const data = (await response.json()) as {
-        ok?: boolean;
-        message?: string;
-        error?: string;
-      };
-
-      if (!response.ok) {
-        setStatus({
-          state: "error",
-          message: data.error || "Something went wrong. Please try again.",
-        });
-        return;
-      }
-
-      setStatus({
-        state: "success",
-        message:
-          data.message || "Thank you! Your message has been sent successfully.",
-      });
-      setName("");
-      setEmail("");
-      setMessage("");
-    } catch {
+    if (trimmedName.length < 2) {
       setStatus({
         state: "error",
-        message: "Network error. You can also email me directly.",
+        message: "Please enter your name (at least 2 characters).",
       });
+      return;
     }
+
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(trimmedEmail)) {
+      setStatus({
+        state: "error",
+        message: "Please enter a valid email address.",
+      });
+      return;
+    }
+
+    if (trimmedMessage.length < 10) {
+      setStatus({
+        state: "error",
+        message: "Please enter a message (at least 10 characters).",
+      });
+      return;
+    }
+
+    const subject = encodeURIComponent(`Portfolio Inquiry from ${trimmedName}`);
+    const body = encodeURIComponent(
+      `Name: ${trimmedName}\nEmail: ${trimmedEmail}\n\n${trimmedMessage}`
+    );
+    window.location.href = `mailto:${PROFILE.email}?subject=${subject}&body=${body}`;
+
+    setStatus({
+      state: "success",
+      message:
+        "Opening your email client with your message pre-filled. You can also copy my email address directly.",
+    });
+    setName("");
+    setEmail("");
+    setMessage("");
   }
 
   return (
