@@ -48,6 +48,8 @@ function renderSkillIcon(icon: SkillCard["icon"], className: string) {
 }
 
 export default function Home() {
+  const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+
   return (
     <div className="flex min-h-screen flex-col bg-[#090d16] text-slate-50">
       <Navbar />
@@ -60,21 +62,29 @@ export default function Home() {
         >
           <div className="mx-auto grid w-full max-w-[1200px] items-center gap-12 px-6 py-16 sm:px-8 lg:grid-cols-2">
             <div className="relative z-10 max-w-[600px]">
-              <p className="text-sm font-semibold uppercase tracking-[2px] text-emerald-400 sm:text-base">
-                HELLO, I&apos;M
-              </p>
+              <div className="inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3.5 py-1 text-xs font-medium text-emerald-300">
+                <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
+                <span>Open to Software Engineering Roles</span>
+              </div>
 
-              <h1 className="mt-3 text-5xl leading-[1.1] font-extrabold uppercase tracking-tight sm:text-[4.25rem]">
+              <h1 className="mt-5 text-5xl leading-[1.1] font-extrabold uppercase tracking-tight sm:text-[4rem]">
                 <span className="block text-slate-50">{PROFILE.firstName}</span>
-                <span className="gradient-text block">{PROFILE.lastName}</span>
+                <span className="block bg-gradient-to-r from-emerald-400 via-teal-300 to-amber-400 bg-clip-text text-transparent">
+                  {PROFILE.lastName}
+                </span>
               </h1>
 
-              <h2 className="mt-4 text-lg font-medium text-slate-400 sm:text-2xl">
-                {PROFILE.headline}
+              <h2 className="mt-4 font-mono text-base font-medium text-slate-300 sm:text-lg">
+                Software Developer &mdash; Python &middot; Django &middot; Web
+                Applications
               </h2>
 
               <p className="mt-5 text-base leading-relaxed text-slate-400">
-                {PROFILE.shortBio}
+                MCA Graduate with hands-on enterprise experience as a Python
+                Developer at Infopark Kochi. Experienced in designing secure
+                MySQL architectures, building robust web applications with
+                Django, optimizing backend queries, and implementing functional
+                machine learning systems.
               </p>
 
               {/* Circular Social Buttons */}
@@ -116,27 +126,115 @@ export default function Home() {
               {/* Pill CTA Buttons */}
               <div className="mt-8 flex flex-wrap items-center gap-4">
                 <a
+                  href={`${basePath}/A_K_Anish_John_CV.pdf`}
+                  download="A_K_Anish_John_CV.pdf"
+                  className="gradient-bg inline-flex items-center justify-center gap-2 rounded-full px-7 py-3 text-sm font-semibold text-slate-950 shadow-[0_4px_15px_rgba(16,185,129,0.3)] transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_8px_25px_rgba(16,185,129,0.45)]"
+                >
+                  <span>Download CV</span>
+                  <ArrowUpRightIcon className="h-4 w-4" />
+                </a>
+                <a
                   href="#projects"
-                  className="gradient-bg inline-flex items-center justify-center rounded-full px-7 py-3 text-sm font-semibold text-slate-950 shadow-[0_4px_15px_rgba(16,185,129,0.3)] transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_8px_25px_rgba(16,185,129,0.45)]"
+                  className="inline-flex items-center justify-center rounded-full border-2 border-emerald-400 px-7 py-2.5 text-sm font-semibold text-emerald-400 transition-all duration-300 hover:-translate-y-0.5 hover:bg-emerald-400/10"
                 >
                   View My Work
                 </a>
                 <a
                   href="#contact"
-                  className="inline-flex items-center justify-center rounded-full border-2 border-emerald-400 px-7 py-2.5 text-sm font-semibold text-emerald-400 transition-all duration-300 hover:-translate-y-0.5 hover:bg-emerald-400/10"
+                  className="inline-flex items-center justify-center rounded-full border border-slate-700 px-6 py-2.5 text-sm font-semibold text-slate-300 transition-all duration-300 hover:-translate-y-0.5 hover:border-amber-400 hover:text-amber-400"
                 >
                   Contact Me
                 </a>
               </div>
             </div>
 
-            {/* Ambient Glow Orbs */}
-            <div
-              className="pointer-events-none relative hidden h-[420px] items-center justify-center lg:flex"
-              aria-hidden="true"
-            >
-              <div className="animate-orb-pulse absolute h-[380px] w-[380px] rounded-full bg-gradient-to-br from-emerald-500/30 to-teal-600/25 blur-[85px]" />
-              <div className="animate-orb-float absolute right-10 bottom-10 h-[280px] w-[280px] rounded-full bg-amber-500/25 blur-[70px]" />
+            {/* Developer Profile Card (Alternative to ambient circles) */}
+            <div className="relative z-10">
+              <div className="overflow-hidden rounded-2xl border border-slate-800 bg-[#111827] shadow-[0_20px_50px_rgba(0,0,0,0.45)]">
+                <div className="flex items-center justify-between border-b border-slate-800 bg-slate-950/60 px-5 py-3.5">
+                  <div className="flex items-center gap-2 font-mono text-xs text-slate-400">
+                    <TerminalIcon className="h-4 w-4 text-emerald-400" />
+                    <span>developer_profile.py</span>
+                  </div>
+                  <span className="rounded-full bg-emerald-500/10 px-2.5 py-0.5 font-mono text-[11px] text-emerald-400">
+                    Python 3.x &middot; Django
+                  </span>
+                </div>
+
+                <div className="space-y-4 p-6 font-mono text-xs leading-relaxed sm:text-sm">
+                  <p className="text-slate-400">
+                    <span className="text-amber-400">class</span>{" "}
+                    <span className="text-emerald-400">SoftwareDeveloper</span>:
+                  </p>
+                  <div className="space-y-2 border-l border-slate-800 pl-4 text-slate-300">
+                    <p>
+                      name ={" "}
+                      <span className="text-amber-300">
+                        &quot;A K Anish John&quot;
+                      </span>
+                    </p>
+                    <p>
+                      role ={" "}
+                      <span className="text-amber-300">
+                        &quot;Python Developer (Trainee)&quot;
+                      </span>
+                    </p>
+                    <p>
+                      company ={" "}
+                      <span className="text-amber-300">
+                        &quot;Altos Technologies, Infopark Kochi&quot;
+                      </span>
+                    </p>
+                    <p>
+                      education ={" "}
+                      <span className="text-amber-300">
+                        &quot;MCA &middot; University of Kerala&quot;
+                      </span>
+                    </p>
+                    <p>
+                      location ={" "}
+                      <span className="text-amber-300">
+                        &quot;Kollam, India&quot;
+                      </span>
+                    </p>
+                    <p>
+                      languages = [
+                      <span className="text-emerald-300">
+                        &quot;English&quot;
+                      </span>
+                      ,{" "}
+                      <span className="text-emerald-300">
+                        &quot;Malayalam&quot;
+                      </span>
+                      ]
+                    </p>
+                  </div>
+
+                  <div className="grid grid-cols-2 gap-3 border-t border-slate-800 pt-4 font-sans">
+                    <div className="rounded-xl border border-slate-800/80 bg-slate-950/50 p-3">
+                      <p className="font-mono text-[11px] uppercase tracking-wider text-slate-500">
+                        Core Focus
+                      </p>
+                      <p className="mt-1 text-xs font-medium text-slate-200">
+                        Django MVC, REST APIs &amp; MySQL
+                      </p>
+                    </div>
+                    <div className="rounded-xl border border-slate-800/80 bg-slate-950/50 p-3">
+                      <p className="font-mono text-[11px] uppercase tracking-wider text-slate-500">
+                        Resume / CV
+                      </p>
+                      <a
+                        href={`${basePath}/A_K_Anish_John_CV.pdf`}
+                        download="A_K_Anish_John_CV.pdf"
+                        className="mt-1 inline-flex items-center gap-1 text-xs font-medium text-emerald-400 hover:underline"
+                      >
+                        <span>Download PDF</span>
+                        <ArrowUpRightIcon className="h-3.5 w-3.5" />
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
         </section>

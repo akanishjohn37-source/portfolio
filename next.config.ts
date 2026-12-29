@@ -4,6 +4,9 @@ const nextConfig: NextConfig = {
   /* config options here */
   output: "export",
   basePath: process.env.GITHUB_ACTIONS ? "/portfolio" : "",
+  env: {
+    NEXT_PUBLIC_BASE_PATH: process.env.GITHUB_ACTIONS ? "/portfolio" : "",
+  },
   images: {
     unoptimized: true,
   },
