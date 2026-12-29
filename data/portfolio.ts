@@ -98,17 +98,6 @@ export const PROJECTS: Project[] = [
     tech: ["Python", "Django", "Pandas", "NumPy"],
     githubUrl: "https://github.com/akanishjohn37-source/Movies-Recommendation-",
   },
-  {
-    title: "Show Spotter",
-    subtitle: "Event Discovery & Seat Booking",
-    description:
-      "User-friendly platform for discovering concerts, sports matches, and theater performances with interactive seat selection.",
-    highlights: [
-      "Designed responsive event discovery and ticket-booking flows for effortless seat selection across live events.",
-    ],
-    tech: ["HTML5", "CSS3", "JavaScript"],
-    githubUrl: "https://github.com/akanishjohn37-source/Show-Spotter",
-  },
 ];
 
 export const EXPERIENCE: ExperienceItem[] = [
