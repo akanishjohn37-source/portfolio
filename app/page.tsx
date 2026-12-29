@@ -379,15 +379,28 @@ export default function Home() {
                       ))}
                     </div>
 
-                    <a
-                      href={project.githubUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-200 transition-colors hover:text-emerald-400"
-                    >
-                      <GitHubIcon className="h-4 w-4" />
-                      <span>Code</span>
-                    </a>
+                    <div className="flex items-center gap-4">
+                      {project.liveUrl && (
+                        <a
+                          href={project.liveUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1 text-xs font-semibold text-emerald-400 transition-colors hover:text-emerald-300"
+                        >
+                          <span>Live Demo</span>
+                          <ArrowUpRightIcon className="h-3.5 w-3.5" />
+                        </a>
+                      )}
+                      <a
+                        href={project.githubUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-200 transition-colors hover:text-emerald-400"
+                      >
+                        <GitHubIcon className="h-4 w-4" />
+                        <span>Code</span>
+                      </a>
+                    </div>
                   </div>
                 </article>
               ))}

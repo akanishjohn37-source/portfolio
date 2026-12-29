@@ -5,6 +5,7 @@ export interface Project {
   highlights: string[];
   tech: string[];
   githubUrl: string;
+  liveUrl?: string;
 }
 
 export interface ExperienceItem {
@@ -115,6 +116,7 @@ export const PROJECTS: Project[] = [
     ],
     tech: ["React", "Python", "Django", "JavaScript", "MySQL"],
     githubUrl: "https://github.com/akanishjohn37-source/AnimaCare",
+    liveUrl: "https://anima-care-beta.vercel.app",
   },
   {
     title: "Smart Queue Management System",
@@ -127,6 +129,7 @@ export const PROJECTS: Project[] = [
     ],
     tech: ["Python", "Django", "JavaScript", "MySQL"],
     githubUrl: "https://github.com/akanishjohn37-source/queue-manager",
+    liveUrl: "https://queue-manager-seven.vercel.app",
   },
   {
     title: "Easy Book",
@@ -138,6 +141,7 @@ export const PROJECTS: Project[] = [
     ],
     tech: ["Python", "Django", "MySQL", "HTML5", "CSS3"],
     githubUrl: "https://github.com/akanishjohn37-source/EasyBook",
+    liveUrl: "https://akanishjohn37-source.github.io/EasyBook/",
   },
   {
     title: "Recommendation System",
