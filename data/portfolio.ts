@@ -30,26 +30,78 @@ export interface CertificationItem {
   date: string;
 }
 
-export interface SkillGroup {
-  category: string;
-  items: string[];
+export interface SkillCard {
+  name: string;
+  icon: "code" | "server" | "database" | "layers" | "cpu" | "terminal" | "cloud" | "globe";
+}
+
+export interface ServiceItem {
+  title: string;
+  description: string;
+  icon: "server" | "database" | "layers";
 }
 
 export const PROFILE = {
   name: "A K Anish John",
+  firstName: "A K ANISH",
+  lastName: "JOHN",
   initials: "AKAJ",
-  headline: "Software Developer",
-  tagline: "Python · Django · Web Applications",
+  headline: "Software Developer | Python • Django • Web Applications",
   location: "Kottarakkara, Kollam, India",
   email: "akanishjohn7@gmail.com",
   phone: "+91 6282346365",
   github: "https://github.com/akanishjohn37-source",
   linkedin: "https://www.linkedin.com/in/a-k-anish-john-638800324",
   languages: ["English", "Malayalam"],
-  availability: "Open to Software Engineering Roles",
-  summary:
-    "MCA Graduate with hands-on enterprise experience as a Python Developer at Infopark Kochi. Experienced in designing secure MySQL architectures, building robust web applications with Django, implementing functional machine learning systems, optimizing backend queries, tracking token states, and managing code logic flows. Seeking an entry-level software engineering role to deliver high-performance microservices and cloud-ready applications.",
+  shortBio:
+    "MCA Graduate & Python Developer at Infopark Kochi crafting scalable Django web applications, secure MySQL architectures, and data-driven backend systems.",
+  aboutParagraphs: [
+    "I am an MCA Graduate with hands-on enterprise experience as a Python Developer at Infopark Kochi, focused on building clean, reliable, and scalable web applications.",
+    "My core strengths include designing secure MySQL architectures, building robust backend services with Django and Django REST Framework, optimizing database queries, and tracking token states across concurrent workflows.",
+    "I also bring practical experience implementing functional machine learning pipelines using Pandas, NumPy, and Scikit-learn, and I am seeking an entry-level software engineering role to deliver high-performance, cloud-ready applications.",
+  ],
+  stats: [
+    { value: "3", label: "Industry Roles & Internships" },
+    { value: "4+", label: "Full-Stack Projects" },
+    { value: "MCA", label: "University of Kerala" },
+  ],
 };
+
+export const SKILL_CARDS: SkillCard[] = [
+  { name: "Python 3.x", icon: "code" },
+  { name: "Django", icon: "server" },
+  { name: "Django REST", icon: "globe" },
+  { name: "MySQL", icon: "database" },
+  { name: "SQLite", icon: "database" },
+  { name: "JavaScript", icon: "code" },
+  { name: "HTML5 & CSS3", icon: "layers" },
+  { name: "Bootstrap 5", icon: "layers" },
+  { name: "Pandas & NumPy", icon: "cpu" },
+  { name: "Scikit-learn", icon: "cpu" },
+  { name: "Git & GitHub", icon: "terminal" },
+  { name: "AWS Cloud", icon: "cloud" },
+];
+
+export const SERVICES: ServiceItem[] = [
+  {
+    title: "Backend & API Engineering",
+    description:
+      "Building scalable MVC web services and RESTful APIs with Python, Django, and Django REST Framework with clean modular logic.",
+    icon: "server",
+  },
+  {
+    title: "Database Architecture",
+    description:
+      "Designing normalized MySQL and SQLite schemas, resolving query bottlenecks, and ensuring race-condition-safe parallel transactions.",
+    icon: "database",
+  },
+  {
+    title: "Full-Stack & Data Systems",
+    description:
+      "Developing responsive web interfaces paired with analytical Python pipelines using Pandas, NumPy, and Scikit-learn.",
+    icon: "layers",
+  },
+];
 
 export const PROJECTS: Project[] = [
   {
@@ -166,37 +218,5 @@ export const CERTIFICATIONS: CertificationItem[] = [
     title: "Web Development Bootcamp",
     issuer: "Udemy",
     date: "Jan 2025",
-  },
-];
-
-export const SKILL_GROUPS: SkillGroup[] = [
-  {
-    category: "Languages",
-    items: ["Python 3.x", "SQL", "JavaScript", "HTML5", "CSS3"],
-  },
-  {
-    category: "Frameworks & Libraries",
-    items: [
-      "Django",
-      "Django REST Framework",
-      "Pandas",
-      "NumPy",
-      "Scikit-learn",
-      "Bootstrap 5",
-    ],
-  },
-  {
-    category: "Databases & Storage",
-    items: ["MySQL", "SQLite"],
-  },
-  {
-    category: "Tools & Cloud",
-    items: [
-      "Git",
-      "GitHub",
-      "Visual Studio Code",
-      "PyCharm",
-      "AWS Cloud Fundamentals",
-    ],
   },
 ];

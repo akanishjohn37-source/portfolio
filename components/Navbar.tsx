@@ -1,37 +1,54 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { CloseIcon, MenuIcon } from "@/components/Icons";
 import { PROFILE } from "@/data/portfolio";
 
 const NAV_LINKS = [
+  { label: "Home", href: "#hero" },
   { label: "About", href: "#about" },
-  { label: "Projects", href: "#projects" },
-  { label: "Experience", href: "#experience" },
   { label: "Skills", href: "#skills" },
+  { label: "What I Do", href: "#services" },
+  { label: "Experience", href: "#experience" },
+  { label: "Projects", href: "#projects" },
   { label: "Contact", href: "#contact" },
 ];
 
 export function Navbar() {
   const [open, setOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
+
+  useEffect(() => {
+    function onScroll() {
+      setScrolled(window.scrollY > 24);
+    }
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
 
   return (
-    <header className="sticky top-0 z-40 border-b border-zinc-200/80 bg-[#fafaf9]/85 backdrop-blur-md">
-      <div className="mx-auto flex max-w-5xl items-center justify-between px-6 py-4">
+    <header
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
+        scrolled
+          ? "h-[70px] border-b border-white/10 bg-[#0a0a0a]/80 shadow-[0_10px_30px_rgba(0,0,0,0.45)] backdrop-blur-md"
+          : "h-20 bg-transparent"
+      }`}
+    >
+      <div className="mx-auto flex h-full max-w-[1200px] items-center justify-between px-6 sm:px-8">
         <a
-          href="#about"
-          className="font-mono text-sm font-semibold tracking-tight text-zinc-900 transition-colors hover:text-zinc-600"
+          href="#hero"
+          className="gradient-text text-2xl font-extrabold tracking-tight"
         >
-          {PROFILE.initials}
-          <span className="text-emerald-600">.</span>
+          {PROFILE.initials}.
         </a>
 
-        <nav className="hidden items-center gap-7 sm:flex" aria-label="Primary">
+        <nav className="hidden items-center gap-7 lg:flex" aria-label="Primary">
           {NAV_LINKS.map((link) => (
             <a
               key={link.href}
               href={link.href}
-              className="text-sm font-medium text-zinc-600 transition-colors hover:text-zinc-950"
+              className="text-sm font-medium text-white/90 transition-colors duration-300 hover:text-[#00d2ff]"
             >
               {link.label}
             </a>
@@ -41,37 +58,42 @@ export function Navbar() {
         <button
           type="button"
           onClick={() => setOpen((prev) => !prev)}
-          className="inline-flex items-center justify-center rounded-lg border border-zinc-200 p-2 text-zinc-700 transition-colors hover:bg-zinc-100 sm:hidden"
+          className="inline-flex items-center justify-center rounded-lg border border-white/10 bg-white/5 p-2 text-white transition-colors hover:border-[#00d2ff] hover:text-[#00d2ff] lg:hidden"
           aria-expanded={open}
           aria-label="Toggle navigation menu"
         >
           {open ? (
-            <CloseIcon className="h-4 w-4" />
+            <CloseIcon className="h-5 w-5" />
           ) : (
-            <MenuIcon className="h-4 w-4" />
+            <MenuIcon className="h-5 w-5" />
           )}
         </button>
       </div>
 
-      {open && (
+      {/* Mobile full-width slide-in drawer */}
+      <div
+        className={`fixed inset-x-0 top-[70px] bottom-0 z-40 bg-[#0a0a0a]/95 backdrop-blur-lg transition-all duration-300 lg:hidden ${
+          open
+            ? "pointer-events-auto translate-x-0 opacity-100"
+            : "pointer-events-none -translate-x-full opacity-0"
+        }`}
+      >
         <nav
-          className="border-t border-zinc-200 bg-[#fafaf9] px-6 py-4 sm:hidden"
+          className="flex h-full flex-col items-center justify-center gap-7 px-6"
           aria-label="Mobile"
         >
-          <div className="flex flex-col gap-3">
-            {NAV_LINKS.map((link) => (
-              <a
-                key={link.href}
-                href={link.href}
-                onClick={() => setOpen(false)}
-                className="text-sm font-medium text-zinc-700 transition-colors hover:text-zinc-950"
-              >
-                {link.label}
-              </a>
-            ))}
-          </div>
+          {NAV_LINKS.map((link) => (
+            <a
+              key={link.href}
+              href={link.href}
+              onClick={() => setOpen(false)}
+              className="text-xl font-semibold text-white transition-colors hover:text-[#00d2ff]"
+            >
+              {link.label}
+            </a>
+          ))}
         </nav>
-      )}
+      </div>
     </header>
   );
 }
