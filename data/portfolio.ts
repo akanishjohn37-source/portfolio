@@ -141,7 +141,6 @@ export const PROJECTS: Project[] = [
     ],
     tech: ["Python", "Django", "MySQL", "HTML5", "CSS3"],
     githubUrl: "https://github.com/akanishjohn37-source/EasyBook",
-    liveUrl: "https://akanishjohn37-source.github.io/EasyBook/",
   },
   {
     title: "Recommendation System",
