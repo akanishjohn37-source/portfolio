@@ -2,13 +2,13 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "A K Anish John — Software Developer | Python & Django",
+  title: "A K Anish John — Software Developer & AI Enthusiast",
   description:
-    "Portfolio of A K Anish John, an MCA Graduate and Python/Django Software Developer at Infopark Kochi specializing in scalable backend architectures, MySQL optimization, and web applications.",
+    "Portfolio of A K Anish John, an MCA Graduate, Software Developer & AI Enthusiast at Infopark Kochi specializing in Python, Django, MySQL architectures, and machine learning systems.",
   openGraph: {
-    title: "A K Anish John — Software Developer",
+    title: "A K Anish John — Software Developer & AI Enthusiast",
     description:
-      "Python, Django, MySQL, and full-stack web applications portfolio.",
+      "Python, Django, MySQL, and AI/ML web applications portfolio.",
     type: "website",
   },
 };

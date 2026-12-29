@@ -46,7 +46,7 @@ export const PROFILE = {
   firstName: "A K ANISH",
   lastName: "JOHN",
   initials: "AKAJ",
-  headline: "Software Developer | Python • Django • Web Applications",
+  headline: "Software Developer & AI Enthusiast",
   location: "Kottarakkara, Kollam, India",
   email: "akanishjohn7@gmail.com",
   phone: "+91 6282346365",
