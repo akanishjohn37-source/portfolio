@@ -329,89 +329,6 @@ export default function Home() {
           </div>
         </section>
 
-        {/* Experience & Education Timeline */}
-        <section id="experience" className="scroll-mt-20 py-20">
-          <div className="mx-auto max-w-[800px] px-6 sm:px-8">
-            <h2 className="gradient-text mb-12 text-center text-3xl font-bold tracking-tight sm:text-[2.5rem]">
-              Experience &amp; Education
-            </h2>
-
-            <div className="relative space-y-6 before:absolute before:top-0 before:bottom-0 before:left-5 before:w-0.5 before:bg-slate-800 md:before:left-1/2 md:before:-translate-x-1/2">
-              {EXPERIENCE.map((item) => (
-                <article
-                  key={`${item.company}-${item.period}`}
-                  className="relative z-10 ml-10 rounded-[15px] border border-slate-800 bg-[#111827] p-6 transition-all duration-300 hover:-translate-y-1 hover:border-emerald-400 md:ml-0"
-                >
-                  <div className="flex flex-wrap items-center justify-between gap-2">
-                    <span className="text-xs font-semibold uppercase tracking-wider text-emerald-400">
-                      {item.period}
-                    </span>
-                    {item.current && (
-                      <span className="rounded-full bg-emerald-500/15 px-2.5 py-0.5 text-xs font-medium text-emerald-300">
-                        Current
-                      </span>
-                    )}
-                  </div>
-                  <h3 className="mt-2 text-lg font-semibold text-slate-50">
-                    {item.role}
-                  </h3>
-                  <p className="mt-0.5 text-sm italic text-slate-400">
-                    {item.company} &middot; {item.location}
-                  </p>
-                  <ul className="mt-3 space-y-1.5 text-sm leading-relaxed text-slate-400">
-                    {item.bullets.map((bullet) => (
-                      <li key={bullet} className="flex gap-2">
-                        <span className="mt-2 h-1 w-1 shrink-0 rounded-full bg-emerald-400" />
-                        <span>{bullet}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </article>
-              ))}
-
-              {EDUCATION.map((edu) => (
-                <article
-                  key={edu.degree}
-                  className="relative z-10 ml-10 rounded-[15px] border border-slate-800 bg-[#111827] p-6 transition-all duration-300 hover:-translate-y-1 hover:border-amber-400 md:ml-0"
-                >
-                  <span className="text-xs font-semibold uppercase tracking-wider text-amber-400">
-                    {edu.period} &middot; Education
-                  </span>
-                  <h3 className="mt-2 text-lg font-semibold text-slate-50">
-                    {edu.degree}
-                  </h3>
-                  <p className="mt-0.5 text-sm italic text-slate-400">
-                    {edu.institution} &middot; {edu.location} ({edu.university})
-                  </p>
-                </article>
-              ))}
-            </div>
-
-            {/* Certifications */}
-            <div className="mt-12">
-              <h3 className="mb-5 text-center text-sm font-semibold uppercase tracking-[2px] text-emerald-400">
-                Certifications
-              </h3>
-              <div className="grid gap-4 sm:grid-cols-3">
-                {CERTIFICATIONS.map((cert) => (
-                  <div
-                    key={cert.title}
-                    className="rounded-[15px] border border-slate-800 bg-[#111827] p-4 transition-all duration-300 hover:-translate-y-1 hover:border-emerald-400"
-                  >
-                    <p className="text-xs font-semibold uppercase tracking-wider text-amber-400">
-                      {cert.date}
-                    </p>
-                    <p className="mt-1.5 text-sm font-medium text-slate-100">
-                      {cert.title}
-                    </p>
-                    <p className="mt-1 text-xs text-slate-400">{cert.issuer}</p>
-                  </div>
-                ))}
-              </div>
-            </div>
-          </div>
-        </section>
-
         {/* Featured Projects Section */}
         <section id="projects" className="scroll-mt-20 py-20">
           <div className="mx-auto max-w-[1200px] px-6 sm:px-8">
@@ -495,6 +412,89 @@ export default function Home() {
               >
                 View All Projects on GitHub
               </a>
+            </div>
+          </div>
+        </section>
+
+        {/* Experience & Education Timeline */}
+        <section id="experience" className="scroll-mt-20 py-20">
+          <div className="mx-auto max-w-[800px] px-6 sm:px-8">
+            <h2 className="gradient-text mb-12 text-center text-3xl font-bold tracking-tight sm:text-[2.5rem]">
+              Experience &amp; Education
+            </h2>
+
+            <div className="relative space-y-6 before:absolute before:top-0 before:bottom-0 before:left-5 before:w-0.5 before:bg-slate-800 md:before:left-1/2 md:before:-translate-x-1/2">
+              {EXPERIENCE.map((item) => (
+                <article
+                  key={`${item.company}-${item.period}`}
+                  className="relative z-10 ml-10 rounded-[15px] border border-slate-800 bg-[#111827] p-6 transition-all duration-300 hover:-translate-y-1 hover:border-emerald-400 md:ml-0"
+                >
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <span className="text-xs font-semibold uppercase tracking-wider text-emerald-400">
+                      {item.period}
+                    </span>
+                    {item.current && (
+                      <span className="rounded-full bg-emerald-500/15 px-2.5 py-0.5 text-xs font-medium text-emerald-300">
+                        Current
+                      </span>
+                    )}
+                  </div>
+                  <h3 className="mt-2 text-lg font-semibold text-slate-50">
+                    {item.role}
+                  </h3>
+                  <p className="mt-0.5 text-sm italic text-slate-400">
+                    {item.company} &middot; {item.location}
+                  </p>
+                  <ul className="mt-3 space-y-1.5 text-sm leading-relaxed text-slate-400">
+                    {item.bullets.map((bullet) => (
+                      <li key={bullet} className="flex gap-2">
+                        <span className="mt-2 h-1 w-1 shrink-0 rounded-full bg-emerald-400" />
+                        <span>{bullet}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </article>
+              ))}
+
+              {EDUCATION.map((edu) => (
+                <article
+                  key={edu.degree}
+                  className="relative z-10 ml-10 rounded-[15px] border border-slate-800 bg-[#111827] p-6 transition-all duration-300 hover:-translate-y-1 hover:border-amber-400 md:ml-0"
+                >
+                  <span className="text-xs font-semibold uppercase tracking-wider text-amber-400">
+                    {edu.period} &middot; Education
+                  </span>
+                  <h3 className="mt-2 text-lg font-semibold text-slate-50">
+                    {edu.degree}
+                  </h3>
+                  <p className="mt-0.5 text-sm italic text-slate-400">
+                    {edu.institution} &middot; {edu.location} ({edu.university})
+                  </p>
+                </article>
+              ))}
+            </div>
+
+            {/* Certifications */}
+            <div className="mt-12">
+              <h3 className="mb-5 text-center text-sm font-semibold uppercase tracking-[2px] text-emerald-400">
+                Certifications
+              </h3>
+              <div className="grid gap-4 sm:grid-cols-3">
+                {CERTIFICATIONS.map((cert) => (
+                  <div
+                    key={cert.title}
+                    className="rounded-[15px] border border-slate-800 bg-[#111827] p-4 transition-all duration-300 hover:-translate-y-1 hover:border-emerald-400"
+                  >
+                    <p className="text-xs font-semibold uppercase tracking-wider text-amber-400">
+                      {cert.date}
+                    </p>
+                    <p className="mt-1.5 text-sm font-medium text-slate-100">
+                      {cert.title}
+                    </p>
+                    <p className="mt-1 text-xs text-slate-400">{cert.issuer}</p>
+                  </div>
+                ))}
+              </div>
             </div>
           </div>
         </section>
