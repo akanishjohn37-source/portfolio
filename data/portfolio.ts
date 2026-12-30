@@ -141,6 +141,7 @@ export const PROJECTS: Project[] = [
     ],
     tech: ["Python", "Django", "MySQL", "HTML5", "CSS3"],
     githubUrl: "https://github.com/akanishjohn37-source/EasyBook",
+    liveUrl: "https://easybook-library.onrender.com",
   },
   {
     title: "Recommendation System",
@@ -152,6 +153,7 @@ export const PROJECTS: Project[] = [
     ],
     tech: ["Python", "Django", "Pandas", "NumPy"],
     githubUrl: "https://github.com/akanishjohn37-source/Movies-Recommendation-",
+    liveUrl: "https://movies-recommendation-ml.onrender.com",
   },
 ];
 
